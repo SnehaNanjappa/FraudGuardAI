@@ -1,0 +1,71 @@
+{
+  "model_name": "RandomForestClassifier (balanced)",
+  "dataset_rows": 2500,
+  "fraud_rate": 0.03,
+  "split_method": "Stratified 70/15/15 (train/val/test)",
+  "threshold": 0.8987,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0,
+  "pr_auc": 1.0,
+  "confusion_matrix": [
+    [
+      364,
+      0
+    ],
+    [
+      0,
+      11
+    ]
+  ],
+  "top_features": [
+    {
+      "feature": "num__transaction_amount",
+      "importance": 0.3136
+    },
+    {
+      "feature": "num__amount_log",
+      "importance": 0.288
+    },
+    {
+      "feature": "num__is_night",
+      "importance": 0.1522
+    },
+    {
+      "feature": "num__hour_of_day",
+      "importance": 0.0906
+    },
+    {
+      "feature": "cat__location_Unknown",
+      "importance": 0.0244
+    },
+    {
+      "feature": "cat__payment_method_Wire Transfer",
+      "importance": 0.0217
+    },
+    {
+      "feature": "cat__merchant_category_Wire Transfer",
+      "importance": 0.0198
+    },
+    {
+      "feature": "cat__merchant_category_Retail",
+      "importance": 0.0184
+    },
+    {
+      "feature": "cat__payment_method_UPI",
+      "importance": 0.0174
+    },
+    {
+      "feature": "cat__merchant_category_Crypto",
+      "importance": 0.0111
+    },
+    {
+      "feature": "cat__merchant_category_Food",
+      "importance": 0.0107
+    },
+    {
+      "feature": "cat__payment_method_Debit Card",
+      "importance": 0.0079
+    }
+  ]
+}
